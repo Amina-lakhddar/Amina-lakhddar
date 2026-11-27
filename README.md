@@ -48,11 +48,18 @@ Hello! I'm **Amina Lakhddar**, a passionate Full-Stack Web Development learner a
 
 ---
 
+
 ## 🌸 Let's Connect
 
 <p align="center">
   <a href="https://github.com/Amina-lakhddar">
     <img src="https://img.shields.io/badge/GitHub-E75480?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/amina-lakhddar-44b046359/">
+    <img src="https://img.shields.io/badge/LinkedIn-FFB6C1?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/amina_lakhddar/">
+    <img src="https://img.shields.io/badge/Instagram-E75480?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://amina-lakhddar.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-FFB6C1?style=for-the-badge&logo=googlechrome&logoColor=white" />
@@ -65,7 +72,3 @@ Hello! I'm **Amina Lakhddar**, a passionate Full-Stack Web Development learner a
   <b>Keep Learning • Keep Building • Keep Growing</b> 🚀
 </p>
 
-<!-- Animated Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=100&section=footer" width="100%" />
-</p>
